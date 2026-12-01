@@ -1,0 +1,416 @@
+
+:root {
+  --ivory: #fffaf2;
+  --cream: #f3e9dc;
+  --gold: #c5a36a;
+  --brown: #49352c;
+  --dark: #241b17;
+  --muted: #89776b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--brown);
+  font-family: "DM Sans", sans-serif;
+}
+
+.announcement {
+  background: var(--dark);
+  color: #e5c994;
+  text-align: center;
+  padding: 11px;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.navbar {
+  background: var(--ivory);
+  padding: 17px 0;
+  border-bottom: 1px solid #eadfce;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--brown);
+}
+
+.navbar-brand span {
+  color: var(--gold);
+}
+
+.navbar-brand small {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 8px;
+  text-align: center;
+  letter-spacing: 3px;
+}
+
+.nav-link {
+  font-size: 11px;
+  letter-spacing: 1px;
+  color: var(--brown);
+  margin-left: 18px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--gold);
+}
+
+/* Hero */
+
+.story-hero {
+  min-height: 470px;
+  background:
+    linear-gradient(rgba(30, 20, 15, .55), rgba(30, 20, 15, .55)),
+    url("https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1800&q=85")
+    center / cover no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+.hero-content p {
+  color: #e5c994;
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+.hero-content h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(45px, 7vw, 78px);
+  margin: 15px 0;
+}
+
+.hero-content h1 em {
+  color: #e5c994;
+}
+
+.hero-content span {
+  font-size: 13px;
+  color: #eee1d0;
+  letter-spacing: 1px;
+}
+
+/* Common */
+
+.section-label {
+  color: var(--gold);
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.gold-line {
+  width: 55px;
+  height: 2px;
+  background: var(--gold);
+  margin: 20px 0;
+}
+
+h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(36px, 5vw, 53px);
+  line-height: 1.1;
+}
+
+p {
+  line-height: 1.9;
+}
+
+.gold-btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--dark);
+  border: 1px solid var(--gold);
+  padding: 14px 25px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: .3s;
+}
+
+.gold-btn:hover {
+  background: transparent;
+  color: var(--brown);
+}
+
+/* Intro */
+
+.intro-section {
+  padding: 100px 0;
+}
+
+.intro-image img {
+  width: 100%;
+  height: 490px;
+  object-fit: cover;
+}
+
+.intro-content {
+  padding: 35px 45px;
+}
+
+.intro-content p:not(.section-label) {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+/* Philosophy */
+
+.philosophy-section {
+  padding: 95px 0;
+  background: var(--cream);
+}
+
+.philosophy-section h2,
+.values-section h2 {
+  color: var(--brown);
+}
+
+.philosophy-description {
+  max-width: 650px;
+  margin: 20px auto;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.philosophy-card {
+  background: var(--ivory);
+  padding: 35px 25px;
+  margin-top: 20px;
+  height: 100%;
+  border: 1px solid #e6d8c6;
+  transition: .4s;
+}
+
+.philosophy-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(55, 35, 20, .08);
+}
+
+.philosophy-card .icon {
+  font-size: 35px;
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.philosophy-card h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 29px;
+}
+
+.philosophy-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Craftsmanship */
+
+.craft-section {
+  padding: 100px 0;
+}
+
+.craft-section p:not(.section-label) {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.craft-image {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+}
+
+.story-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--brown);
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 8px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+/* Ingredients */
+
+.ingredients-section {
+  padding: 90px 0;
+  background: var(--cream);
+}
+
+.ingredients-image {
+  width: 100%;
+  height: 470px;
+  object-fit: cover;
+}
+
+.ingredients-content {
+  padding: 35px 40px;
+}
+
+.ingredients-content p:not(.section-label) {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* Values */
+
+.values-section {
+  padding: 90px 0;
+}
+
+.value-item {
+  padding: 30px 10px;
+  border-top: 1px solid #dfcfb9;
+  margin-top: 20px;
+}
+
+.value-item h3 {
+  color: var(--gold);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 45px;
+}
+
+.value-item p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Final banner */
+
+.final-banner {
+  padding: 90px 20px;
+  background:
+    linear-gradient(rgba(36, 27, 23, .78), rgba(36, 27, 23, .78)),
+    url("https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1600&q=85")
+    center / cover no-repeat;
+  color: white;
+}
+
+.final-banner p {
+  color: #e5c994;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.final-banner h2 {
+  font-size: clamp(40px, 6vw, 65px);
+  margin: 15px 0;
+}
+
+.final-banner span {
+  color: #e8ddce;
+  font-size: 13px;
+}
+
+/* Footer */
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 50px 15px 25px;
+}
+
+footer h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 30px;
+  letter-spacing: 4px;
+}
+
+footer h3 span {
+  color: var(--gold);
+}
+
+footer p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #cbbba8;
+}
+
+.footer-links {
+  margin: 25px 0;
+}
+
+.footer-links a {
+  color: #e5c994;
+  text-decoration: none;
+  font-size: 11px;
+  margin: 0 12px;
+}
+
+footer small {
+  color: #9e8d7d;
+  font-size: 9px;
+}
+
+/* Reveal animation */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+  .intro-section,
+  .craft-section,
+  .ingredients-section,
+  .philosophy-section,
+  .values-section {
+    padding: 65px 0;
+  }
+
+  .intro-image img,
+  .craft-image,
+  .ingredients-image {
+    height: 340px;
+  }
+
+  .intro-content,
+  .ingredients-content {
+    padding: 35px 10px;
+  }
+
+  .craft-section .row {
+    gap: 30px;
+  }
+
+  .nav-link {
+    margin-left: 0;
+    padding: 10px 0;
+  }
+
+  .footer-links a {
+    display: inline-block;
+    margin: 8px;
+  }
+}
