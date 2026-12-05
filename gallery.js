@@ -71,13 +71,6 @@ const galleryItems = [
     image: "https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=1000&q=85"
   },
   {
-    name: "Garlic Bread",
-    category: "bread",
-    label: "Daily Fresh",
-    description: "Golden garlic bread inspiration.",
-    image: "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?auto=format&fit=crop&w=1000&q=85"
-  },
-  {
     name: "Luxury Gift Box",
     category: "special",
     label: "Special Collection",
