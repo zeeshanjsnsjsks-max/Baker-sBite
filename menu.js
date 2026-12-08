@@ -38,8 +38,8 @@ const products = [
     {id:24, name:"Brownie Party Tray", category:"trays", price:3200, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2Ysz-4Fqq5C2aTPBLI43a6e0K6s-ZZFnFC4P7CzbdqkTvMebfLQ8ZzAo4&s=10", desc:"Rich chocolate brownie selection."},
     {id:25, name:"Sandwich Party Tray", category:"trays", price:2800, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBUO2A8ZN0Dz-gbF4_loOmodSXHQekvSD0mZ2kic-MQg&s=10", desc:"Freshly prepared party sandwiches."},
     {id:26, name:"Cookies Gift Tray", category:"trays", price:2500, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkCNvnmP94wMflzdqU5SZ516bDsDBtRIi1VLCqtBVrjg&s=10", desc:"Premium assorted cookies."},
-    {id:27, name:"Mixed Bakery Tray", category:"trays", price:4200, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKH8p3TAqXU2d6mzx2vnt8sQr5rFRYmYIWy8ob3BA9iQ&s=10", desc:"A collection of bakery favourites."},
-    {id:28, name:"Celebration Dessert Tray", category:"trays", price:4500, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHk2ub6CV4qHdxZuTbr6oj_SASi5DOmRQA4KMAnDappg&s=10", desc:"Special dessert collection for events."},
+    {id:27, name:"Mixed Bakery Tray", category:"trays", price:4200, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgWrY286k-lKxGpf4ZkEDq8YsW5hpNXMMrsOpqt-786w&s=10", desc:"A collection of bakery favourites."},
+    {id:28, name:"Celebration Dessert Tray", category:"trays", price:4500, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlqp-k3-ETclGmgnn4z6Rz1Ts8qJLrPIW2a9u8YQLOQw&s=10", desc:"Special dessert collection for events."},
 
     // ========== SAMOSAS (7) ==========
     {id:29, name:"Chicken Cheese Samosa", category:"samosas", price:180, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiqV5cohKYyH89JmxpFhnWyjx3YBvu6NEOqPkUOUu4yQ&s=10", desc:"Crispy samosa with chicken and cheese."},
