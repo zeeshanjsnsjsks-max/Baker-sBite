@@ -10,7 +10,7 @@ const products = [
     // ========== CAKES (10) ==========
     {id:1, name:"Chocolate Fudge Cake", category:"cakes", price:2500, image:"https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600", desc:"Rich chocolate cake with smooth fudge."},
     {id:2, name:"Red Velvet Cake", category:"cakes", price:2800, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7QoAxMRDPBLvTTB4DtL3XxygFr9QPdCIs1TE3XoxiWQ&s=10", desc:"Classic red velvet with cream cheese."},
-    {id:3, name:"Black Forest Cake", category:"cakes", price:2600, image:"https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=600", desc:"Chocolate, cream and cherries."},
+    {id:3, name:"Black Forest Cake", category:"cakes", price:2600, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDBO1B6y55dVTNbzGSiCK0KTCRW85l_Pvy_dljw0Nihw&s=10", desc:"Chocolate, cream and cherries."},
     {id:4, name:"Vanilla Dream Cake", category:"cakes", price:2200, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzh1VwPweYzVTlVDL_0prEpt_IIMP8Zrp70yXgZxM4Jg&s=10", desc:"Soft vanilla sponge with buttercream."},
     {id:5, name:"Strawberry Cake", category:"cakes", price:2700, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNZU9D485U2e6LkzpD62n5t7plKBnGEeV-0V-kBMtW4g&s=10", desc:"Fresh strawberry cream cake."},
     {id:6, name:"Lotus Biscoff Cake", category:"cakes", price:3200, image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHzG4ygzq2VgI16XGQnjgx3ufxl4FPSlBH8ZSNJpna5Q&s=10", desc:"Delicious caramel biscuit layers."},
