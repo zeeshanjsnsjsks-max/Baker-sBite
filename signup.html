@@ -8,117 +8,90 @@
 
     <link rel="stylesheet" href="signup.css">
 
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
-    <div class="signup-container">
+<div class="signup-container">
 
-        <div class="signup-image">
-            <div class="image-overlay">
-                <span class="brand-small">MAISON SUCRÉE</span>
-                <h1>Sweet Moments<br>Begin Here.</h1>
-                <p>Join our world of handcrafted delights and unforgettable flavours.</p>
-            </div>
+    <div class="signup-image">
+        <div class="image-content">
+            <h1>MAISON SUCRÉE</h1>
+            <p>Every sweet moment begins here.</p>
+        </div>
+    </div>
+
+    <div class="signup-form-section">
+
+        <div class="form-header">
+            <h2>Create Account</h2>
+            <p>Join us and enjoy something sweet.</p>
         </div>
 
-        <div class="signup-form-section">
+        <form id="signupForm" novalidate>
 
-            <a href="index.html" class="back-home">
-                <i class="fas fa-arrow-left"></i> Back to Home
-            </a>
-
-            <div class="form-content">
-
-                <div class="logo">
-                    <span>MAISON</span>
-                    <span class="logo-gold">SUCRÉE</span>
-                </div>
-
-                <p class="welcome">CREATE YOUR ACCOUNT</p>
-
-                <h2>Join Our Family</h2>
-
-                <p class="description">
-                    Create an account to discover our exclusive bakery collection.
-                </p>
-
-                <form id="signupForm">
-
-                    <div class="input-group">
-                        <label>Full Name</label>
-                        <div class="input-box">
-                            <i class="fas fa-user"></i>
-                            <input type="text" id="fullName" placeholder="Enter your full name" required>
-                        </div>
-                    </div>
-
-                    <div class="input-group">
-                        <label>Email Address</label>
-                        <div class="input-box">
-                            <i class="fas fa-envelope"></i>
-                            <input type="email" id="email" placeholder="Enter your email" required>
-                        </div>
-                    </div>
-
-                    <div class="input-group">
-                        <label>Phone Number</label>
-                        <div class="input-box">
-                            <i class="fas fa-phone"></i>
-                            <input type="tel" id="phone" placeholder="Enter your phone number" required>
-                        </div>
-                    </div>
-
-                    <div class="input-group">
-                        <label>Password</label>
-                        <div class="input-box">
-                            <i class="fas fa-lock"></i>
-                            <input type="password" id="password" placeholder="Create a password" required>
-                            <i class="fas fa-eye toggle-password" id="togglePassword"></i>
-                        </div>
-                    </div>
-
-                    <div class="input-group">
-                        <label>Confirm Password</label>
-                        <div class="input-box">
-                            <i class="fas fa-lock"></i>
-                            <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
-                        </div>
-                    </div>
-
-                    <label class="terms">
-                        <input type="checkbox" id="terms">
-                        <span>I agree to the Terms & Conditions</span>
-                    </label>
-
-                    <button type="submit" class="signup-btn">
-                        CREATE ACCOUNT <i class="fas fa-arrow-right"></i>
-                    </button>
-
-                    <p id="message"></p>
-
-                </form>
-
-                <div class="divider">
-                    <span>OR</span>
-                </div>
-
-                <p class="login-link">
-                    Already have an account?
-                    <a href="login.html">Login Now</a>
-                </p>
-
-                <p class="footer-text">
-                    © 2026 MAISON SUCRÉE. All Rights Reserved.
-                </p>
-
+            <label>Full Name</label>
+            <div class="input-box">
+                <i class="fa-regular fa-user"></i>
+                <input type="text" id="fullName" placeholder="Enter your full name">
             </div>
-        </div>
+            <small class="error-text" id="nameError"></small>
+
+            <label>Email Address</label>
+            <div class="input-box">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+            <small class="error-text" id="emailError"></small>
+
+            <label>Phone Number</label>
+            <div class="input-box">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="phone" placeholder="Enter your phone number">
+            </div>
+            <small class="error-text" id="phoneError"></small>
+
+            <label>Password</label>
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" placeholder="Create a password">
+                <i class="fa-regular fa-eye toggle-password" id="togglePassword"></i>
+            </div>
+            <small class="error-text" id="passwordError"></small>
+
+            <label>Confirm Password</label>
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="confirmPassword" placeholder="Confirm your password">
+                <i class="fa-regular fa-eye toggle-password" id="toggleConfirmPassword"></i>
+            </div>
+            <small class="error-text" id="confirmPasswordError"></small>
+
+            <div class="terms">
+                <input type="checkbox" id="terms">
+                <label for="terms">I agree to the Terms & Conditions</label>
+            </div>
+            <small class="error-text" id="termsError"></small>
+
+            <button type="submit" class="signup-btn">CREATE ACCOUNT</button>
+
+            <p id="message"></p>
+
+        </form>
+
+        <p class="login-link">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </p>
 
     </div>
 
-    <script src="signup.js"></script>
+</div>
+
+<script src="signup.js"></script>
 </body>
 </html>

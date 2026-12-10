@@ -1,56 +1,133 @@
 
 const loginForm = document.getElementById("loginForm");
 
-const emailInput = document.getElementById("email");
-const passwordInput = document.getElementById("password");
+const email = document.getElementById("email");
+const password = document.getElementById("password");
 const message = document.getElementById("message");
 
 // DEMO LOGIN CREDENTIALS
-const correctEmail = "zeeshanjsn";
-const correctPassword = "2608g1";
+const correctEmail = "user@gmail.com";
+const correctPassword = "12345678";
 
 // SHOW / HIDE PASSWORD
 document.getElementById("togglePassword").addEventListener("click", function () {
 
-    if (passwordInput.type === "password") {
-        passwordInput.type = "text";
+    if (password.type === "password") {
+        password.type = "text";
         this.classList.replace("fa-eye", "fa-eye-slash");
     } else {
-        passwordInput.type = "password";
+        password.type = "password";
         this.classList.replace("fa-eye-slash", "fa-eye");
     }
 
 });
 
 // LOGIN VALIDATION
-loginForm.addEventListener("submit", function (e) {
+loginForm.addEventListener("submit", function (event) {
 
-    e.preventDefault();
+    event.preventDefault();
 
-    const email = emailInput.value.trim();
-    const password = passwordInput.value.trim();
+    let isValid = true;
 
-    if (email === correctEmail && password === correctPassword) {
+    // CLEAR PREVIOUS ERRORS
+    document.querySelectorAll(".error-text").forEach(error => {
+        error.textContent = "";
+    });
 
-        message.textContent = "Login successful! Welcome to MAISON SUCRÉE.";
-        message.className = "success";
+    document.querySelectorAll(".input-box").forEach(box => {
+        box.classList.remove("invalid");
+    });
+
+    message.textContent = "";
+    message.className = "";
+
+    // EMAIL VALIDATION
+    if (!email.value.trim()) {
+
+        showError(email, "emailError", "Please enter your email address.");
+        isValid = false;
+
+    } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
+
+        showError(email, "emailError", "Please enter a valid email address.");
+        isValid = false;
+
+    }
+
+    // PASSWORD VALIDATION
+    if (!password.value) {
+
+        showError(password, "passwordError", "Please enter your password.");
+        isValid = false;
+
+    } else if (password.value.length < 8) {
+
+        showError(password, "passwordError", "Password must be at least 8 characters.");
+        isValid = false;
+
+    }
+
+    // CHECK LOGIN CREDENTIALS
+    if (!isValid) {
+        message.textContent = "Please correct the highlighted fields.";
+        message.classList.add("error");
+        return;
+    }
+
+    if (
+        email.value.trim().toLowerCase() === correctEmail &&
+        password.value === correctPassword
+    ) {
+
+        message.textContent = "Login successful! Welcome back.";
+        message.classList.add("success");
 
         setTimeout(() => {
             window.location.href = "index.html";
-        }, 1500);
+        }, 1000);
 
     } else {
 
-        message.textContent = "Incorrect email or password. Please try again.";
-        message.className = "error";
+        message.textContent = "Invalid email or password. Please try again.";
+        message.classList.add("error");
 
     }
 
 });
 
+// ERROR FUNCTION
+function showError(input, errorId, errorMessage) {
+
+    document.getElementById(errorId).textContent = errorMessage;
+
+    input.closest(".input-box").classList.add("invalid");
+
+}
+
+// CLEAR ERRORS WHILE TYPING
+[email, password].forEach(input => {
+
+    input.addEventListener("input", function () {
+
+        const errorId = this.id + "Error";
+
+        document.getElementById(errorId).textContent = "";
+
+        this.closest(".input-box").classList.remove("invalid");
+
+        message.textContent = "";
+        message.className = "";
+
+    });
+
+});
+
 // FORGOT PASSWORD
-document.getElementById("forgotPassword").addEventListener("click", function (e) {
-    e.preventDefault();
-    message.textContent = "Please contact the bakery administrator for account assistance.";
-    message.className = "error";
+document.getElementById("forgotPassword").addEventListener("click", function (event) {
+
+    event.preventDefault();
+
+    message.textContent = "Please contact customer support to reset your password.";
+    message.classList.add("error");
+
 });
